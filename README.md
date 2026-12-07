@@ -38,8 +38,6 @@ The website contains information about me, my interests, and my projects. It als
 │   └── js/
 │       └── compressor.js
 ├── huffArchiver/
-│   ├── src/
-│   ├── Makefile
 │   └── huffArchiver
 └── temp/
 ```
