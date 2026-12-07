@@ -42,66 +42,6 @@ The website contains information about me, my interests, and my projects. It als
 └── temp/
 ```
 
-## Getting Started
-
-### Prerequisites
-
-Make sure you have the following installed:
-
-- Python 3
-- GCC
-- Make
-
-### 1. Clone the repository
-
-```bash
-git clone <repository-url>
-cd <repository-directory>
-```
-
-### 2. Build the Huffman archiver
-
-Compile the C program before starting the Flask application:
-
-```bash
-cd huffArchiver
-make
-cd ..
-```
-
-### 3. Set up the Python environment
-
-Create and activate a virtual environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Install the dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the application
-
-```bash
-python3 app.py
-```
-
-Open the website in your browser:
-
-```text
-http://127.0.0.1:5000
-```
-
-The compressor is available at:
-
-```text
-http://127.0.0.1:5000/compressor
-```
-
 ## Huffman Compressor
 
 The compressor uses a custom C implementation of Huffman coding.
@@ -119,7 +59,6 @@ The Flask application handles file uploads and downloads, while the actual compr
 ## Notes
 
 - The maximum upload size is 50 MB.
-- The Huffman executable must be compiled before running the Flask application.
 - Decompressed files are downloaded as `decompressed_file.bin`.
 - Uploaded and processed files are stored temporarily.
 - Tailwind CSS is loaded through its CDN.
