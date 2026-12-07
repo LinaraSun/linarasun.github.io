@@ -1,0 +1,12 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Temporary uploaded and processed files
+temp/*
+!temp/.gitkeep
