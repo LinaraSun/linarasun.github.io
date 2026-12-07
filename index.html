@@ -1,16 +1,21 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Linara | Portfolio</title>
+    <meta name="description" content="Личный сайт и портфолио">
 
+    <title>Линара Санкубаева — Личный сайт</title>
+
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
 
     <style>
         body {
@@ -19,119 +24,185 @@
     </style>
 </head>
 
-<body class="bg-stone-50 text-stone-800">
+<body class="bg-stone-50 text-stone-800 antialiased">
 
-    <main class="max-w-5xl mx-auto px-6 py-16 md:py-24">
+    <main class="max-w-4xl mx-auto px-6 py-16 md:py-24">
 
-        <header class="flex flex-col md:flex-row items-center md:items-start gap-10 mb-20">
+        <!-- Profile -->
+        <section class="flex flex-col-reverse md:flex-row gap-10 md:gap-14 items-start">
 
-            <div class="w-40 h-40 md:w-48 md:h-48 shrink-0">
-                <img
-                    src="photo.jpg"
-                    alt="Your profile photo"
-                    class="w-full h-full object-cover rounded-2xl shadow-sm"
-                >
-            </div>
-
-            <div class="text-center md:text-left">
-                <p class="text-sm font-medium tracking-widest uppercase text-stone-500 mb-3">
-                    Hello, I'm
+            <div class="flex-1">
+                <p class="text-sm text-stone-500 mb-3">
+                    Личный сайт
                 </p>
 
-                <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-4">
-                    Linara Sankubaeva
+                <h1 class="text-4xl md:text-5xl font-semibold tracking-tight mb-4">
+                    Линара Санкубаева
                 </h1>
 
-                <p class="text-lg text-stone-600 mb-6">
-                    Software engineering student at SPbU
+                <p class="text-lg text-stone-600 mb-8">
+                    Студентка СПбГУ
                 </p>
 
-                <div class="flex flex-wrap justify-center md:justify-start gap-4">
-                    <a
-                        href="mailto:linarasankubaeva55@mail.ru"
-                        target="_blank"
-                        class="px-5 py-2.5 bg-stone-900 text-white rounded-lg text-sm font-medium hover:bg-stone-700 transition"
-                    >
-                        Contact me
-                    </a>
-
-                    <a
-                        href="https://github.com/LinaraSun"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="px-5 py-2.5 border border-stone-300 rounded-lg text-sm font-medium hover:bg-stone-100 transition"
-                    >
-                        GitHub ↗
-                    </a>
+                <div class="space-y-4 text-stone-600 leading-relaxed">
+                    <p>
+                        Привет! Меня зовут Линара. Я родилась и выросла в Саратовской области,
+                        сейчас учусь на направлении "Программная инженерия" СПбГУ,
+                        изучаю разные аспекты программирования.
+                    </p>
                 </div>
+
+                <!-- Interests -->
+                <div class="mt-8">
+                    <h2 class="text-sm font-semibold uppercase tracking-wider
+                               text-stone-400 mb-3">
+                        Интересы
+                    </h2>
+
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-stone-200/70 rounded-full
+                                     text-sm">Геймдев</span>
+                        <span class="px-3 py-1.5 bg-stone-200/70 rounded-full
+                                     text-sm">Рукоделие</span>
+                        <span class="px-3 py-1.5 bg-stone-200/70 rounded-full
+                                     text-sm">Изучение языков</span>
+                    </div>
+                </div>
+
             </div>
-        </header>
 
-        <section class="mb-16">
-            <h2 class="text-xl font-semibold mb-5">About me</h2>
-
-            <p class="text-stone-600 leading-8 max-w-3xl">
-                I was born in a small town in Saratov region. I finished
-		high school there with a gold medal for academic excellence.
-		In my last years of secondary school I was focused on
-		computer science, mainly on game development and web development.
-		Afterwords I applied to study software engineering at SPbU and was admitted.
-            </p>
-        </section>
-
-        <section class="mb-16">
-            <h2 class="text-xl font-semibold mb-5">Interests</h2>
-
-            <div class="flex flex-wrap gap-3">
-                <span class="px-4 py-2 bg-white border border-stone-200 rounded-full text-sm">
-                    Game development
-                </span>
-
-                <span class="px-4 py-2 bg-white border border-stone-200 rounded-full text-sm">
-                    Languages
-                </span>
-
-		<span class="px-4 py-2 bg-white border border-stone-200 rounded-full text-sm">
-                    Writing
-                </span>
-
-                <span class="px-4 py-2 bg-white border border-stone-200 rounded-full text-sm">
-                    Beading
-                </span>
-
-                <span class="px-4 py-2 bg-white border border-stone-200 rounded-full text-sm">
-                    Crochet
-                </span>
-            </div>
-        </section>
-
-        <section class="border-t border-stone-200 pt-10">
-            <h2 class="text-xl font-semibold mb-5">Get in touch</h2>
-
-            <div class="flex flex-col sm:flex-row gap-6 text-sm">
-                <a
-                    href="mailto:linarasankubaeva55@mail.ru"
-                    target="_blank"
-                    class="text-stone-600 hover:text-stone-900 transition"
+            <!-- Photo -->
+            <div class="w-full md:w-64 shrink-0">
+                <img
+                    src="photo.jpg"
+                    alt="Мое фото"
+                    class="w-full aspect-[3/4] object-cover rounded-2xl"
                 >
-                    ✉ linarasankubaeva55@mail.ru
+            </div>
+
+        </section>
+
+
+        <!-- Projects -->
+        <section class="mt-20">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-2xl font-semibold tracking-tight">
+                    Проекты
+                </h2>
+
+                <a href="https://github.com/LinaraSun"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="text-sm text-stone-500 hover:text-stone-900 transition">
+                    Другие проекты →
+                </a>
+            </div>
+
+            <div class="grid gap-5">
+
+                <!-- Project 1 -->
+                <article class="p-6 bg-white border border-stone-200
+                                rounded-2xl hover:border-stone-400 transition">
+                    <div class="flex flex-col sm:flex-row
+                                sm:items-center sm:justify-between gap-3">
+
+                        <h3 class="text-lg font-semibold">
+                            Huffman Archiver
+                        </h3>
+
+                        <a href="https://github.com/LinaraSun/HuffmanArchiver"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="text-sm text-stone-500 hover:text-stone-900
+                                  transition whitespace-nowrap">
+                            GitHub ↗
+                        </a>
+                    </div>
+
+                    <p class="mt-3 text-stone-600 text-sm leading-relaxed">
+                        Архиватор файлов на языке C с использованием
+                        алгоритма кодирования Хаффмана.
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-xs text-stone-500">C</span>
+                        <span class="text-xs text-stone-500">Shell</span>
+                        <span class="text-xs text-stone-500">Makefile</span>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="p-6 bg-white border border-stone-200
+                                rounded-2xl hover:border-stone-400 transition">
+                    <div class="flex flex-col sm:flex-row
+                                sm:items-center sm:justify-between gap-3">
+
+                        <h3 class="text-lg font-semibold">
+                            Weather App
+                        </h3>
+
+                        <a href="https://sourcecraft.dev/spbu-coding-2025/weather-linarasankubaeva"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="text-sm text-stone-500 hover:text-stone-900
+                                  transition whitespace-nowrap">
+                            SourceCraft ↗
+                        </a>
+                    </div>
+
+                    <p class="mt-3 text-stone-600 text-sm leading-relaxed">
+                        Android-приложение для просмотра прогноза погоды
+                        с использованием Open-Meteo API и локального
+                        хранения данных.
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-xs text-stone-500">Kotlin</span>
+                        <span class="text-xs text-stone-500">Android</span>
+                        <span class="text-xs text-stone-500">Room</span>
+                    </div>
+                </article>
+
+                <!-- Add more projects here -->
+
+            </div>
+        </section>
+
+
+        <!-- Contacts -->
+        <section class="mt-20 pt-8 border-t border-stone-200">
+            <h2 class="text-2xl font-semibold tracking-tight mb-5">
+                Контакты
+            </h2>
+
+            <div class="flex flex-wrap gap-x-8 gap-y-4 text-stone-600">
+
+                <a href="mailto:linarasankubaeva55@mail.ru"
+                   class="hover:text-stone-950 transition">
+                    Email ↗
                 </a>
 
-                <a
-                    href="https://github.com/LinaraSun"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-stone-600 hover:text-stone-900 transition"
-                >
+                <a href="https://github.com/LinaraSun"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="hover:text-stone-950 transition">
                     GitHub ↗
                 </a>
+
+                <a href="https://sourcecraft.dev/users/linarasankubaeva/overview"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="hover:text-stone-950 transition">
+                    SourceCraft ↗
+                </a>
+
             </div>
         </section>
 
-        <footer class="mt-20 pt-6 border-t border-stone-200">
-            <p class="text-sm text-stone-400 text-center">
-                © 2026 Linara Sankubaeva. All rights reserved.
-            </p>
+
+        <!-- Footer -->
+        <footer class="mt-20 text-sm text-stone-400">
+            © 2026 Линара Санкубаева
         </footer>
 
     </main>
